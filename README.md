@@ -1,14 +1,29 @@
-# RoboArena
+<h1 align="center">RoboArena</h1>
 
-![Status: In Development](https://img.shields.io/badge/Status-In%20Development-d29922)
-![Domain: Educational Robotics](https://img.shields.io/badge/Domain-Educational%20Robotics-0969da)
-![Project: IC-PBL](https://img.shields.io/badge/Project-IC--PBL-8250df)
+<p align="center">
+  <strong>Bringing AI education to life through physical robotics games.</strong><br>
+  An industry-collaborative educational game built around autonomous territory capture.
+</p>
 
-#### Vision-based physical robotics game for interactive AI education.
+<p align="center">
+  Kwangwoon University &nbsp;·&nbsp; Industry-Collaborative IC-PBL &nbsp;·&nbsp; 2026
+</p>
 
-**Real Robots · Real Arena · Autonomous Gameplay**
+<p align="center">
+  <a href="#overview"><b>Project Overview</b></a> &nbsp;·&nbsp;
+  <a href="#game-design"><b>Game Design</b></a> &nbsp;·&nbsp;
+  <a href="#physical-arena"><b>Physical Arena</b></a> &nbsp;·&nbsp;
+  <a href="assets/maps/arena_layout_en.svg"><b>Arena Map</b></a>
+</p>
 
-Kwangwoon University | Industry-Collaborative IC-PBL | 2026
+<p align="center">
+  <img alt="Industry collaboration: IC-PBL" src="https://img.shields.io/badge/Industry%20Collaboration-IC--PBL-0969da?style=flat-square"/>
+  <img alt="Platform: Physical robotics" src="https://img.shields.io/badge/Platform-Physical%20Robotics-238636?style=flat-square"/>
+  <img alt="Domain: AI education" src="https://img.shields.io/badge/Domain-AI%20Education-8250df?style=flat-square"/>
+  <img alt="Status: In development" src="https://img.shields.io/badge/Status-In%20Development-6e7781?style=flat-square"/>
+</p>
+
+---
 
 ## Overview
 
