@@ -27,11 +27,9 @@
 
 ## Overview
 
-RoboArena is an educational robotics game being developed through industry collaboration. It is designed to introduce learners to computer vision, autonomous decision-making, and robot control through competitive territory capture on a physical playing field.
+RoboArena is an industry-collaborative educational game in which two Quacky quadruped robots compete for territory using external camera-based vision.
 
-Two Quacky quadruped robots and two external cameras form the basis of the physical game. Each robot features eight servo motors and an ESP32-C3 controller with Wi-Fi connectivity. Simulation is used for development and preliminary validation.
-
-> **Development status:** Work in progress. Physical gameplay integration and validation are ongoing. Source code is planned for public release after development and collaboration approval.
+> Under development. Open-source release planned after validation and collaboration approval.
 
 ## Game Design
 
