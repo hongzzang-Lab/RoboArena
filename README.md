@@ -1,8 +1,8 @@
 <h1 align="center">RoboArena</h1>
 
 <p align="center">
-  <strong>Bringing AI education to life through physical robotics games.</strong><br>
-  An industry-collaborative educational game built around autonomous territory capture.
+  <strong>A physical AI educational game for high school students.</strong><br>
+  Developed through industry collaboration to teach AI and robotics through autonomous territory capture.
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## Overview
 
-RoboArena is an industry-collaborative educational game in which two Quacky quadruped robots compete for territory using external camera-based vision.
+RoboArena is a physical AI learning game for high school students, where two Quacky quadruped robots compete for territory using camera-based vision.
 
 > Under development. Open-source release planned after validation and collaboration approval.
 
