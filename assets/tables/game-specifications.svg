@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 317" width="760" height="317" role="img" aria-labelledby="title desc">
+<title id="title">Game design specifications</title>
+<desc id="desc">Robot platform: Quacky quadruped robots × 2; Capture zones: 5; Capture duration: 3 seconds; Protection duration: 5 seconds; Minimum robot separation: 200 mm; Contested zones: First-arrival priority</desc>
+<rect x="0" y="0" width="760" height="317" fill="#ffffff"/>
+<g stroke="#252525" stroke-opacity="0.30" stroke-width="1" fill="none">
+<rect x="0.5" y="0.5" width="759" height="316"/>
+<path d="M340 1V316 M1 46H759 M1 91H759 M1 136H759 M1 181H759 M1 226H759 M1 271H759"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#171717">
+<text x="18" y="29" font-weight="600">Parameter</text>
+<text x="358" y="29" font-weight="600">Specification</text>
+<text x="18" y="74">Robot platform</text>
+<text x="358" y="74">Quacky quadruped robots × 2</text>
+<text x="18" y="119">Capture zones</text>
+<text x="358" y="119">5</text>
+<text x="18" y="164">Capture duration</text>
+<text x="358" y="164">3 seconds</text>
+<text x="18" y="209">Protection duration</text>
+<text x="358" y="209">5 seconds</text>
+<text x="18" y="254">Minimum robot separation</text>
+<text x="358" y="254">200 mm</text>
+<text x="18" y="299">Contested zones</text>
+<text x="358" y="299">First-arrival priority</text>
+</g>
+</svg>
