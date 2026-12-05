@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 272" width="760" height="272" role="img" aria-labelledby="title desc">
+<title id="title">Physical arena specifications</title>
+<desc id="desc">Arena dimensions: 905 × 900 mm; Reference marker dictionary: ArUco DICT_4X4_50; Corner marker IDs: 0, 1, 2, 3; Marker size: 50 × 50 mm (black region); Marker card size: 70 × 70 mm</desc>
+<rect x="0" y="0" width="760" height="272" fill="#ffffff"/>
+<g stroke="#252525" stroke-opacity="0.30" stroke-width="1" fill="none">
+<rect x="0.5" y="0.5" width="759" height="271"/>
+<path d="M340 1V271 M1 46H759 M1 91H759 M1 136H759 M1 181H759 M1 226H759"/>
+</g>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#171717">
+<text x="18" y="29" font-weight="600">Parameter</text>
+<text x="358" y="29" font-weight="600">Specification</text>
+<text x="18" y="74">Arena dimensions</text>
+<text x="358" y="74">905 × 900 mm</text>
+<text x="18" y="119">Reference marker dictionary</text>
+<text x="358" y="119">ArUco DICT_4X4_50</text>
+<text x="18" y="164">Corner marker IDs</text>
+<text x="358" y="164">0, 1, 2, 3</text>
+<text x="18" y="209">Marker size</text>
+<text x="358" y="209">50 × 50 mm (black region)</text>
+<text x="18" y="254">Marker card size</text>
+<text x="358" y="254">70 × 70 mm</text>
+</g>
+</svg>
