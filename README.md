@@ -29,7 +29,7 @@
 
 RoboArena is an educational robotics game being developed through industry collaboration. It is designed to introduce learners to computer vision, autonomous decision-making, and robot control through competitive territory capture on a physical playing field.
 
-Two Duckbert walking robots and two external cameras form the basis of the physical game. Simulation is used for development and preliminary validation.
+Two Quacky quadruped robots and two external cameras form the basis of the physical game. Each robot features eight servo motors and an ESP32-C3 controller with Wi-Fi connectivity. Simulation is used for development and preliminary validation.
 
 > **Development status:** Work in progress. Physical gameplay integration and validation are ongoing. Source code is planned for public release after development and collaboration approval.
 
@@ -39,7 +39,7 @@ The objective is to capture and retain territories within the allotted game time
 
 | Parameter | Specification |
 | :--- | :--- |
-| Robot platform | Duckbert walking robots × 2 |
+| Robot platform | Quacky quadruped robots × 2 |
 | Capture zones | 5 |
 | Capture duration | 3 seconds |
 | Protection duration | 5 seconds |
