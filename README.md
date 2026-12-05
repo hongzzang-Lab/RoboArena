@@ -52,3 +52,7 @@ The objective is to capture and retain territories within the allotted game time
 </p>
 
 [View arena map](assets/maps/arena_layout_en.svg)
+
+## License
+
+Original project code published in this repository is available under the [MIT License](LICENSE). Third-party code, dependencies, datasets and model weights retain their own licenses. The release of the implementation remains subject to validation and collaboration approval.
