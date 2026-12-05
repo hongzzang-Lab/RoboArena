@@ -35,14 +35,9 @@ RoboArena is an industry-collaborative educational game in which two Quacky quad
 
 The objective is to capture and retain territories within the allotted game time while avoiding collisions with the opposing robot.
 
-| Parameter | Specification |
-| :--- | :--- |
-| Robot platform | Quacky quadruped robots × 2 |
-| Capture zones | 5 |
-| Capture duration | 3 seconds |
-| Protection duration | 5 seconds |
-| Minimum robot separation | 200 mm |
-| Contested zones | First-arrival priority |
+<p>
+  <img src="assets/tables/game-specifications.svg" alt="Robot platform: Quacky quadruped robots × 2; Capture zones: 5; Capture duration: 3 seconds; Protection duration: 5 seconds; Minimum robot separation: 200 mm; Contested zones: First-arrival priority" width="760"/>
+</p>
 
 ## Physical Arena
 
@@ -52,12 +47,8 @@ The objective is to capture and retain territories within the allotted game time
 
 > English arena schematic showing camera placement, reference marker coordinates, and board dimensions. Gameplay zone markings are not included in this reference layout.
 
-| Parameter | Specification |
-| :--- | :--- |
-| Arena dimensions | 905 × 900 mm |
-| Reference marker dictionary | ArUco DICT_4X4_50 |
-| Corner marker IDs | 0, 1, 2, 3 |
-| Marker size | 50 × 50 mm (black region) |
-| Marker card size | 70 × 70 mm |
+<p>
+  <img src="assets/tables/arena-specifications.svg" alt="Arena dimensions: 905 × 900 mm; Reference marker dictionary: ArUco DICT_4X4_50; Corner marker IDs: 0, 1, 2, 3; Marker size: 50 × 50 mm (black region); Marker card size: 70 × 70 mm" width="760"/>
+</p>
 
 [View arena map](assets/maps/arena_layout_en.svg)
