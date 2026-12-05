@@ -34,10 +34,10 @@ The objective is to capture and retain territories within the allotted game time
 ## Physical Arena
 
 <p align="center">
-  <img src="assets/maps/map_905x900_1px1mm.png" alt="Physical arena reference map with four ArUco corner markers" width="500"/>
+  <img src="assets/maps/arena_layout_en.svg" alt="Physical arena reference map with four ArUco corner markers" width="700"/>
 </p>
 
-> Current arena reference map with four ArUco corner markers. Gameplay zone markings are not included in this reference layout.
+> English arena schematic showing camera placement, reference marker coordinates, and board dimensions. Gameplay zone markings are not included in this reference layout.
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -45,6 +45,6 @@ The objective is to capture and retain territories within the allotted game time
 | Reference marker dictionary | ArUco DICT_4X4_50 |
 | Corner marker IDs | 0, 1, 2, 3 |
 | Marker size | 50 × 50 mm (black region) |
-| Map resolution | 1 pixel/mm |
+| Marker card size | 70 × 70 mm |
 
-[View arena map](assets/maps/map_905x900_1px1mm.png)
+[View arena map](assets/maps/arena_layout_en.svg)
